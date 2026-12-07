@@ -1,0 +1,154 @@
+/* configuracoes iniciais */
+*{
+    margin: 0;
+    padding: 0;
+}
+main {
+    margin: 0 auto;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    background-color: #a3998d;
+}
+
+/* Estilizando o cronometro */
+.cronômetro {
+    height: 80vh;
+    width: 80vw;
+    max-width: 1000px;
+    max-height: 700px;
+    min-width: 300px;
+    min-height: 300px;
+    background-color:#1e1e1e;
+    border-radius: 5px;
+}
+.contador-box {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.contador-box {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.contador {
+    width: min(80%, 500px);
+}
+
+.text {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    color: #a39ea0;
+    font-size: 1.2rem;
+}
+
+.numbers {
+    width: 100%;
+    margin-top: 1rem;
+    background-color: #292929;
+    border-radius: 5px;
+    color: #d1d1d1;
+    text-align: center;
+}
+
+#counter {
+    font-size: clamp(4rem, 8vw, 6rem);
+    font-weight: 200;
+}
+.text {
+    color: #a39ea0;
+    font-size: 1.2rem;
+}
+.text p:nth-child(1) {
+    grid-column: 1;
+}
+.text p:nth-child(2) {
+    grid-column: 3;
+}
+.text p:nth-child(3) {
+    grid-column: 5;
+}
+.numbers {
+    margin-top: 1.5vw;
+    background-color: #292929;
+    border-radius: 5px;
+    color: #d1d1d1;
+    font-size: clamp(2rem, 15vw, 6rem);
+}
+
+/* estilizando os botoes */
+.botoes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 3rem;
+}
+.botoes button {
+    height: clamp(38px, 5vh, 65px);
+    width: clamp(90px, 12vh, 180px);
+    font-size: clamp(1rem, 2.3vw, 1.5rem);
+    border: none;
+    border-top: solid 1px #4d4d4d;
+    border-radius: 5px;
+    background-color: #3a3a3a;
+    color: #888787;
+    font-weight: 900;
+    cursor: pointer;
+    transition: 0.15s;
+}
+.botoes button:hover {
+    color: rgb(177, 177, 177);
+}
+#start:focus {
+    background-color: #229f40;
+    border-top: solid 1px #75bf86;
+    color: white;
+}
+#pause:focus {
+    background-color: #ffbd36;
+    border-top: solid 1px #dfb96c;
+    color: white;
+}
+#stop:focus {
+    background-color: #f65f47;
+    border-top: solid 1px #ea9183;
+    color: white;
+}
+
+@media (max-width: 480px) {
+    .cronômetro {
+        width: 95vw;
+        min-width: 0;
+    }
+
+    .text, .numbers {
+        width: 75vw;
+    }
+
+    .botoes {
+        width: 80%;
+        padding: rem 1rem 0;
+        box-sizing: border-box;
+        gap: 0.5rem;
+    }
+
+    .botoes button {
+        flex: 1;
+        min-width: 0;
+        width: auto;
+    }
+}
