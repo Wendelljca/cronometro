@@ -30,10 +30,3 @@ cronometro/
 ├── style.css    # Estilos do mostrador e dos controles
 └── index.js     # Lógica do cronômetro (setInterval)
 ```
-
-## Autor
-
-Wendell Junio Costa Albuquerque — estudante de Ciência da Computação, em busca de estágio em desenvolvimento front-end/web.
-
-- GitHub: https://github.com/Wendelljca
-- LinkedIn: https://www.linkedin.com/in/wendell-junio-704825365/
